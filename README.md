@@ -1,6 +1,9 @@
 # Physics-project
 This project visualizes the concept of young's double slit experiment and the theory of quantum eraser.
 
+Live Demo
+https://resilient-meerkat-6879d4.netlify.app/
+
 # ABOUT:
 This repositry contains my first semester physics project created using HTML, CSS, and JavaScript.
 Users can adjust physical parameters like wavelength and slit separation, and the output graph dynamically shows the interference pattern, demonstrating wave–particle duality and the quantum eraser effect.
